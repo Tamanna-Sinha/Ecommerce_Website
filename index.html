@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>E-Commerce Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+
+            <div class="logo">
+                <h2></h2>
+            </div>
+
+            <ul class="menu">
+                <li class="active"><i class="fa-solid fa-house"></i> Home</li>
+                <li><i class="fa-solid fa-compass"></i> Explore</li>
+                <li><i class="fa-solid fa-bookmark"></i> Saved</li>
+                <li><i class="fa-solid fa-cart-shopping"></i> Cart</li>
+                <li><i class="fa-solid fa-tag"></i> Selling</li>
+                <li><i class="fa-solid fa-user"></i> Profile</li>
+                <li><i class="fa-solid fa-clock-rotate-left"></i> Purchase History</li>
+                <li><i class="fa-solid fa-envelope"></i> Contact</li>
+                <li><i class="fa-solid fa-gear"></i> Settings</li>
+            </ul>
+
+            <div class="help-box">
+                <h3>Need Help?</h3>
+                <p>Customer support available 24/7</p>
+                <button>Contact Now</button>
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Navbar -->
+            <header class="navbar">
+
+                <button class="menu-btn" id="menuBtn">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <div class="search-box">
+                    <i class="fa-solid fa-search"></i>
+                    <input type="text" placeholder="Search products...">
+                </div>
+
+                <div class="nav-icons">
+                    <i class="fa-regular fa-bell"></i>
+                    <i class="fa-regular fa-envelope"></i>
+                    <img src="https://i.pravatar.cc/40"
+                    alt="profile">
+                </div>
+
+            </header>
+
+            <!-- Hero Section -->
+            <section class="hero">
+
+                <div class="hero-left">
+
+                    <div class="tag">
+                        🎧 Best Seller
+                    </div>
+
+                    <h1>
+                        Sony Wireless<br>
+                        Headphones
+                    </h1>
+
+                    <p>
+                        Premium quality sound with noise cancellation.
+                        Comfortable and stylish for everyday use.
+                    </p>
+
+                    <div class="price">
+                        ₹9,999
+                    </div>
+
+                    <div class="buttons">
+                        <button class="cart-btn">
+                            Add to Cart
+                        </button>
+
+                        <button class="buy-btn">
+                            Buy Now
+                        </button>
+                    </div>
+
+                </div>
+
+                <div class="hero-right">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=700"
+                    alt="headphone">
+                </div>
+
+            </section>
+
+            <!-- Products -->
+            <section class="products">
+
+                <div class="section-title">
+                    <h2>Featured Products</h2>
+                    <a href="#">See All</a>
+                </div>
+
+                <div class="product-grid">
+
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400">
+                        <h4>Nike Shoes</h4>
+                        <p>₹4,999</p>
+                    </div>
+
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400">
+                        <h4>Smart Watch</h4>
+                        <p>₹7,499</p>
+                    </div>
+
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400">
+                        <h4>iPhone</h4>
+                        <p>₹74,999</p>
+                    </div>
+
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=400">
+                        <h4>Gaming Headset</h4>
+                        <p>₹5,499</p>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Categories -->
+            <section class="categories">
+
+                <div class="section-title">
+                    <h2>Popular Categories</h2>
+                </div>
+
+                <div class="category-grid">
+
+                    <div class="category-card">
+                        🎧 Electronics
+                    </div>
+
+                    <div class="category-card">
+                        👟 Fashion
+                    </div>
+
+                    <div class="category-card">
+                        📱 Mobiles
+                    </div>
+
+                    <div class="category-card">
+                        ⌚ Accessories
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- Right Panel -->
+        <aside class="right-panel">
+
+            <div class="promo-card">
+                <h3>50% OFF</h3>
+                <p>Special offer this week</p>
+                <button>Shop Now</button>
+            </div>
+
+            <div class="deals">
+                <h3>Daily Deals</h3>
+
+                <div class="deal-item">
+                    <span>AirPods Pro</span>
+                    <strong>₹14,999</strong>
+                </div>
+
+                <div class="deal-item">
+                    <span>MacBook Air</span>
+                    <strong>₹84,999</strong>
+                </div>
+
+                <div class="deal-item">
+                    <span>Gaming Mouse</span>
+                    <strong>₹2,999</strong>
+                </div>
+
+            </div>
+
+        </aside>
+
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
